@@ -1,0 +1,1 @@
+/home/ket/.local/bin/esptool.py
