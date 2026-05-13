@@ -1,0 +1,13 @@
+.pio/
+.pioenvs/
+.piolib/
+.piodeps/
+.vscode/.browse.c_cpp.db*
+esptool.py
+*.o
+*.d
+*.a
+*.elf
+*.bin
+*.map
+*.checksum
